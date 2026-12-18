@@ -1,5 +1,9 @@
+"""Write the midnight-fridge one-liner to /output/entry.txt."""
+
 import os
 
+# One sentence, 150 characters: the chicken stares back, so the
+# narrator knocks like it might be dressed by then.
 LINE = (
     "I opened the fridge at midnight, saw the leftover chicken staring "
     "back, closed the door, counted to ten, and knocked like it might "
